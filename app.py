@@ -383,7 +383,7 @@ iface = gr.Interface(
     
     Processing may take 30-60 seconds. You can find the download button in the top-right corner of the generated GIF.
     """,
-    # (Removed examples and cache_examples)
+    delete_cache=(86400,86400)
 )
 
 if __name__ == "__main__":
